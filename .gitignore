@@ -1,0 +1,7 @@
+# Ignore Maven output folder.
+/target/
+
+# Ignore IntelliJ
+*.iml
+/.idea
+/.idea/*
